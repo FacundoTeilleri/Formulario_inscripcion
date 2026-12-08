@@ -8,11 +8,24 @@ Formulario de inscripción web desarrollado en equipo con **HTML, CSS, PHP y Jav
 
 ## 📸 Capturas
 
-<p align="center">
-  <img src="guia-imagenes/inicio.png" width="32%" alt="Página de inicio"/>
-  <img src="guia-imagenes/formulario.png" width="32%" alt="Formulario de inscripción"/>
-  <img src="guia-imagenes/preguntas.png" width="32%" alt="Preguntas frecuentes con alertas"/>
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="guia-imagenes/Pagina_de_inicio.jpg" alt="Página de inicio"/><br/><sub><b>Página de inicio</b></sub></td>
+    <td align="center"><img src="guia-imagenes/fromulario.jpg" alt="Formulario de inscripción"/><br/><sub><b>Formulario de inscripción</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="guia-imagenes/campos_incompletos_formulario.jpg" alt="Validación de campos incompletos"/><br/><sub><b>Validación de campos incompletos</b></sub></td>
+    <td align="center"><img src="guia-imagenes/registro.jpg" alt="Registro"/><br/><sub><b>Registro</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="guia-imagenes/respuesta.jpg" alt="Respuesta al enviar"/><br/><sub><b>Respuesta al enviar el formulario</b></sub></td>
+    <td align="center"><img src="guia-imagenes/Preguntas_frecuentes.jpg" alt="Preguntas frecuentes"/><br/><sub><b>Preguntas frecuentes</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="guia-imagenes/Preguntas%20frecuentes%20validaciones%20alertas%20modernas.jpg" alt="Preguntas frecuentes con alertas"/><br/><sub><b>Preguntas frecuentes con alertas (SweetAlert2)</b></sub></td>
+    <td align="center"><img src="guia-imagenes/Botones(formulario,%20preguntas%20frecuentes,%20redes).jpg" alt="Botones"/><br/><sub><b>Botones: formulario, preguntas frecuentes y redes</b></sub></td>
+  </tr>
+</table>
 
 ---
 
